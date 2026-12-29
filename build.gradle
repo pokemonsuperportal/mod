@@ -1,9 +1,0 @@
-plugins { id 'net.fabricmc.fabric-loom' version '1.17.21' }
-version = '0.8.0'
-group = 'it.bivio'
-dependencies {
-    minecraft 'com.mojang:minecraft:26.3'
-    implementation 'net.fabricmc:fabric-loader:0.19.5'
-    implementation 'net.fabricmc.fabric-api:fabric-api:0.158.0+26.3' // usa la più recente per 26.3
-}
-tasks.withType(JavaCompile).configureEach { options.release = 25; options.encoding = 'UTF-8' }
