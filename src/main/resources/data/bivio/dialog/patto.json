@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Una proposta",
+  "color": "green",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:totem_of_undying"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Il tuo rivale propone un patto: affrontare insieme ciò che custodisce il potere del cuore."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Accetto il patto",
+    "color": "green"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 14"
+   }
+  },
+  {
+   "label": {
+    "text": "Rifiuto",
+    "color": "red"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

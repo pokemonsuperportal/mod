@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Loki",
+  "color": "green",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:clock"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Il cuore resta qui. Qualcosa sta divorando il mio Archivio.\n\nFermalo, e ti dirò cosa sta arrivando."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Accetto la missione",
+    "color": "green"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 3"
+   }
+  },
+  {
+   "label": {
+    "text": "Non ancora",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

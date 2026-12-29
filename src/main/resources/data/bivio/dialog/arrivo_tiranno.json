@@ -1,0 +1,39 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Sei il sovrano",
+  "color": "dark_green",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:netherite_helmet"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Cinque regni non ti riconoscono. Scendi nei loro labirinti e prendi i cinque Sigilli.\n\nPremi G per il diario."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Chiudi",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

@@ -1,0 +1,39 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Loki",
+  "color": "green",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:iron_sword"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "È nella sala, dietro di te. Non farlo arrivare all'altare."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Chiudi",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "La tua ultima scelta",
+  "color": "aqua",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:end_crystal"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Il cuore è al suo posto. Dove vuoi vivere?"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Torna a casa",
+    "color": "aqua"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 6"
+   }
+  },
+  {
+   "label": {
+    "text": "Resta a Battle World",
+    "color": "green"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 7"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": false
+}

@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Terra-Vetta",
+  "color": "aqua",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:spyglass"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Grattacieli, sirene, gente che guarda il cielo. Gli eroi si stanno radunando.\n\nTre leggii custodiscono i ricordi. Qualcuno ti aspetta nella piazza."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Vivi qui",
+    "color": "green"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 32"
+   }
+  },
+  {
+   "label": {
+    "text": "Chiudi",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

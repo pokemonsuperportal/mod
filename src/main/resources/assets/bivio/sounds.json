@@ -1,0 +1,82 @@
+{
+ "musica.archivio": {
+  "sounds": [
+   {
+    "name": "bivio:archivio",
+    "stream": true
+   }
+  ]
+ },
+ "musica.battleworld": {
+  "sounds": [
+   {
+    "name": "bivio:battleworld",
+    "stream": true
+   }
+  ]
+ },
+ "musica.collisione": {
+  "sounds": [
+   {
+    "name": "bivio:collisione",
+    "stream": true
+   }
+  ]
+ },
+ "musica.finale": {
+  "sounds": [
+   {
+    "name": "bivio:finale",
+    "stream": true
+   }
+  ]
+ },
+ "musica.aurelia": {
+  "sounds": [
+   {
+    "name": "bivio:aurelia",
+    "stream": true
+   }
+  ]
+ },
+ "musica.telaria": {
+  "sounds": [
+   {
+    "name": "bivio:telaria",
+    "stream": true
+   }
+  ]
+ },
+ "musica.fari": {
+  "sounds": [
+   {
+    "name": "bivio:fari",
+    "stream": true
+   }
+  ]
+ },
+ "musica.cinerea": {
+  "sounds": [
+   {
+    "name": "bivio:cinerea",
+    "stream": true
+   }
+  ]
+ },
+ "musica.vetta": {
+  "sounds": [
+   {
+    "name": "bivio:vetta",
+    "stream": true
+   }
+  ]
+ },
+ "musica.inchiostro": {
+  "sounds": [
+   {
+    "name": "bivio:inchiostro",
+    "stream": true
+   }
+  ]
+ }
+}

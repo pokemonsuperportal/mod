@@ -1,0 +1,39 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Sigillo di Sabbie",
+  "color": "gold",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:echo_shard"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Il Re Vuoto è caduto. Il regno ora ti riconosce.\n\nApri il diario con G per vedere quanti Sigilli hai."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Chiudi",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

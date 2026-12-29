@@ -1,0 +1,39 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Il cuore è tuo",
+  "color": "gold",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "incursions:world_heart"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Il Sovrano di Ferro è caduto. Riporta il cuore all'altare."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Torna all'Archivio",
+    "color": "gold"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 5"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": false
+}

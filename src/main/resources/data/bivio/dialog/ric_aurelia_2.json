@@ -1,0 +1,39 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Ricordo 3 di 3",
+  "color": "yellow",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:writable_book"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Lettera: ci nascondiamo nelle cantine. Se leggi, accendi la torre."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Chiudi",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

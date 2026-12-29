@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "ATTENTO",
+  "color": "red",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "incursions:world_heart"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Questa scelta cambierà il gioco. Non potrai tornare indietro.\n\nQuale strada prendi?"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Tieni il cuore: diventa il tiranno",
+    "color": "dark_green"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 1"
+   }
+  },
+  {
+   "label": {
+    "text": "Salva il multiverso: cerca Loki",
+    "color": "gold"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 2"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": false
+}

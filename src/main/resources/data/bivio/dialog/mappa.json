@@ -1,0 +1,116 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Mappa dei mondi",
+  "color": "aqua",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:recovery_compass"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Ogni mondo ha vissuto una storia. Scegli dove andare."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Aurelia: La città che non dorme più",
+    "color": "aqua"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 17"
+   }
+  },
+  {
+   "label": {
+    "text": "Telaria: Il mondo appeso a un filo",
+    "color": "aqua"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 18"
+   }
+  },
+  {
+   "label": {
+    "text": "Quattro Fari: La casa dei Pionieri",
+    "color": "aqua"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 19"
+   }
+  },
+  {
+   "label": {
+    "text": "Cinerea: Il mondo dove hai perso",
+    "color": "aqua"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 20"
+   }
+  },
+  {
+   "label": {
+    "text": "Terra-Vetta: La città dei difensori",
+    "color": "aqua"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 21"
+   }
+  },
+  {
+   "label": {
+    "text": "Terra-Inchiostro: Il mondo dipinto",
+    "color": "aqua"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 22"
+   }
+  },
+  {
+   "label": {
+    "text": "Torna a Battle World",
+    "color": "gold"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 4"
+   }
+  },
+  {
+   "label": {
+    "text": "Chiudi",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

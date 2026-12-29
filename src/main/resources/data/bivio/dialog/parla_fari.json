@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Tu, il Custode dei Fari",
+  "color": "gold",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:player_head"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "I quattro Pionieri sono stati rapiti dal Sovrano di Ferro. La mappa è nella cantina della casa, ma i suoi soldati la sorvegliano."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Affronto la minaccia",
+    "color": "green"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 30"
+   }
+  },
+  {
+   "label": {
+    "text": "Non ancora",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

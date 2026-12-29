@@ -1,0 +1,12 @@
+execute in bivio:aurelia as @e[tag=bv.auto,distance=0..] at @s run tp @s ~ ~ ~0.2
+execute in bivio:aurelia as @e[tag=bv.auto,x=-6,y=0,z=40,dx=12,dy=4,dz=8] at @s run tp @s ~ ~ ~-80
+execute in bivio:telaria as @e[tag=bv.auto,distance=0..] at @s run tp @s ~ ~ ~0.2
+execute in bivio:telaria as @e[tag=bv.auto,x=-6,y=0,z=40,dx=12,dy=4,dz=8] at @s run tp @s ~ ~ ~-80
+execute in bivio:fari as @e[tag=bv.auto,distance=0..] at @s run tp @s ~ ~ ~0.2
+execute in bivio:fari as @e[tag=bv.auto,x=-6,y=0,z=40,dx=12,dy=4,dz=8] at @s run tp @s ~ ~ ~-80
+execute in bivio:cinerea as @e[tag=bv.auto,distance=0..] at @s run tp @s ~ ~ ~0.2
+execute in bivio:cinerea as @e[tag=bv.auto,x=-6,y=0,z=40,dx=12,dy=4,dz=8] at @s run tp @s ~ ~ ~-80
+execute in bivio:vetta as @e[tag=bv.auto,distance=0..] at @s run tp @s ~ ~ ~0.2
+execute in bivio:vetta as @e[tag=bv.auto,x=-6,y=0,z=40,dx=12,dy=4,dz=8] at @s run tp @s ~ ~ ~-80
+execute in bivio:inchiostro as @e[tag=bv.auto,distance=0..] at @s run tp @s ~ ~ ~0.2
+execute in bivio:inchiostro as @e[tag=bv.auto,x=-6,y=0,z=40,dx=12,dy=4,dz=8] at @s run tp @s ~ ~ ~-80

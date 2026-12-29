@@ -1,0 +1,50 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Diario",
+  "color": "aqua",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:writable_book"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Sigilli: 1 su 5\n\nCenere: x 500, z 0\nBrina: x 155, z 476\nRadici: x -405, z 294\nSabbie: x -405, z -294\nAbisso: x 155, z -476\n\nI labirinti sono sotto le fortezze: scendi dalla scala."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Vai a Battle World",
+    "color": "gold"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 4"
+   }
+  },
+  {
+   "label": {
+    "text": "Chiudi",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

@@ -1,0 +1,61 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Il mio regno",
+  "color": "dark_green",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:netherite_helmet"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Battle World è tuo. Come vuoi governare?"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Con la pace: guardiani di ferro",
+    "color": "aqua"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 34"
+   }
+  },
+  {
+   "label": {
+    "text": "Con la paura: pattuglie armate",
+    "color": "red"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 35"
+   }
+  },
+  {
+   "label": {
+    "text": "Chiudi",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

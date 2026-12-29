@@ -1,0 +1,83 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Il Bivio del Multiverso",
+  "color": "gold",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "incursions:world_heart"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "La tua storia."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Apri il diario",
+    "color": "aqua"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 8"
+   }
+  },
+  {
+   "label": {
+    "text": "Il mio regno",
+    "color": "dark_green"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 33"
+   }
+  },
+  {
+   "label": {
+    "text": "Riscrivi il multiverso",
+    "color": "light_purple"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 40"
+   }
+  },
+  {
+   "label": {
+    "text": "Alleanze",
+    "color": "green"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 10"
+   }
+  },
+  {
+   "label": {
+    "text": "Chiudi",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}

@@ -1,0 +1,127 @@
+{
+ "type": "minecraft:multi_action",
+ "title": {
+  "text": "Carta bianca",
+  "color": "light_purple",
+  "bold": true
+ },
+ "body": [
+  {
+   "type": "minecraft:item",
+   "item": {
+    "id": "minecraft:nether_star"
+   }
+  },
+  {
+   "type": "minecraft:plain_message",
+   "width": 320,
+   "contents": {
+    "text": "Questo universo è vuoto. Decidi tu cosa esiste. Mentre sei qui sei in modalità creativa."
+   }
+  }
+ ],
+ "actions": [
+  {
+   "label": {
+    "text": "Terra: prato",
+    "color": "green"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 41"
+   }
+  },
+  {
+   "label": {
+    "text": "Terra: sabbia",
+    "color": "yellow"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 42"
+   }
+  },
+  {
+   "label": {
+    "text": "Terra: neve",
+    "color": "white"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 43"
+   }
+  },
+  {
+   "label": {
+    "text": "Fai nascere una città",
+    "color": "aqua"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 44"
+   }
+  },
+  {
+   "label": {
+    "text": "Fai crescere una foresta",
+    "color": "dark_green"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 45"
+   }
+  },
+  {
+   "label": {
+    "text": "Porta la vita",
+    "color": "gold"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 46"
+   }
+  },
+  {
+   "label": {
+    "text": "Cancella tutto",
+    "color": "red"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 48"
+   }
+  },
+  {
+   "label": {
+    "text": "Torna a casa",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 47"
+   }
+  },
+  {
+   "label": {
+    "text": "Chiudi",
+    "color": "gray"
+   },
+   "width": 260,
+   "action": {
+    "type": "minecraft:run_command",
+    "command": "trigger bivio set 9"
+   }
+  }
+ ],
+ "columns": 1,
+ "pause": false,
+ "can_close_with_escape": true
+}
